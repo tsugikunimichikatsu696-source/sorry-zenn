@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12"><title>A Letter for Zenn</title>
+<style>
+:root{--bg:#090b12;--panel:#111521;--muted:#9299aa;--text:#e7e9ef;--line:#252b3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#202638 0%,#0c101a 40%,#07090f 100%);color:var(--text);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 76% 30%,#fff 99%,transparent),radial-gradient(1px 1px at 45% 72%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 82%,#fff 99%,transparent);background-size:230px 210px;animation:drift 22s linear infinite}
+@keyframes drift{to{transform:translateY(18px)}}
+.wrap{width:min(760px,92%);margin:auto;padding:34px 0 60px;position:relative}
+.top{text-align:center;color:#778096;font:11px/1.6 Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;margin:12px 0 50px}
+.hero{text-align:center;padding:28px 12px 46px}.moon{width:74px;height:74px;border-radius:50%;margin:0 auto 30px;background:linear-gradient(135deg,#e2e5ee,#7d879d);box-shadow:0 0 45px #9ca8c533;position:relative}
+.moon:after{content:"";position:absolute;width:67px;height:67px;border-radius:50%;background:#111725;top:-9px;left:17px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;color:#929bb0;text-transform:uppercase}
+h1{font-size:clamp(42px,9vw,76px);font-weight:400;letter-spacing:-2px;margin:18px 0 12px}h1 span{color:#aab4cc;font-style:italic}
+.sub{font-size:17px;color:#9ca3b3;line-height:1.8;max-width:490px;margin:0 auto}
+.rule{width:54px;height:1px;background:#68748e;margin:30px auto}
+.card{background:linear-gradient(145deg,#151b29e8,#0e121ceF);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,6vw,44px);box-shadow:0 22px 80px #0006;margin:0 0 22px}
+.card h2{font-weight:400;font-size:25px;margin:0 0 22px;color:#dce1ed}.card p{font-size:17px;line-height:1.95;color:#b8bfce;margin:0 0 16px}.card p:last-child{margin-bottom:0}
+.emphasis{color:#e4e8f2;font-style:italic}.signature{margin-top:30px!important;color:#dce1ed!important;font-size:19px!important}
+.small{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#7e879b}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+button{font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#dce2ef;background:#20283a;border:1px solid #39445d;border-radius:999px;padding:14px 20px;cursor:pointer;transition:.2s}
+button:hover{background:#2b354b;transform:translateY(-2px)}button.secondary{background:transparent;color:#a5adbd}
+.hidden{display:none}.note{font:13px/1.8 Arial,sans-serif;color:#7f889b;text-align:center;max-width:500px;margin:22px auto 0}
+footer{text-align:center;color:#626b7e;font:11px Arial,sans-serif;letter-spacing:2px;margin-top:44px}
+.fade{animation:appear 1.2s ease both}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.top{margin-bottom:34px}.card p{font-size:16px}.hero{padding-bottom:32px}}
+</style></head><body>
+<main class="wrap">
+<div class="top">A message that I should have said sooner</div>
+<section class="hero fade"><div class="moon"></div><div class="eyebrow">For Zenn</div>
+<h1>I'm <span>sorry.</span></h1>
+<p class="sub">Some words are difficult to say face to face.<br>But that doesn't mean they should remain unsaid.</p>
+<div class="rule"></div><div class="small">Please read this whenever you're ready</div></section>
+<section class="card fade"><h2>Dear Zenn,</h2>
+<p>I know I hurt you, and I've been thinking about it. I am genuinely sorry for what I did.</p>
+<p>I don't want to make excuses or act like it wasn't a big deal. Whatever my intention was, the impact on you matters, and I should have been more careful with my words and actions.</p>
+<p>You didn't deserve to be hurt by someone who calls you a friend. I understand that saying “sorry” cannot instantly fix things, and I don't expect it to.</p>
+<p class="emphasis">I just want you to know that I regret hurting you, and I wish I had handled things differently.</p>
+<p>If you're upset, I understand. If you need space, I'll respect that. You don't have to reply right away, or even forgive me before you're ready.</p>
+<p>I hope, with time, I can show through my actions that I mean this apology.</p>
+<p class="signature">— hell.nah.dzyre & aroha.056</p></section>
+<section class="card fade"><div class="small">One thing I want you to remember</div>
+<p style="font-size:21px;line-height:1.8;margin-top:16px;color:#d9deea">Our friendship matters to me. I'm sorry that my actions made you feel otherwise.</p></section>
+<div class="actions"><button id="readBtn" type="button">Read one more thing</button><button class="secondary" id="quietBtn" type="button">A quiet moment</button></div>
+<section class="card hidden" id="extra" aria-live="polite"><h2>And finally…</h2>
+<p>I can't change what happened, but I can take responsibility for it and try to do better. I won't pressure you to move on just because I've apologised.</p>
+<p>Thank you for reading this. I'm sorry, Zenn.</p></section>
+<p class="note" id="quiet" aria-live="polite"></p><footer>MADE WITH SINCERITY · 2026</footer>
+</main>
+<script>
+const readBtn=document.getElementById('readBtn'),extra=document.getElementById('extra');
+readBtn.addEventListener('click',()=>{extra.classList.remove('hidden');extra.scrollIntoView({behavior:'smooth',block:'center'});readBtn.textContent='Thank you for reading';readBtn.disabled=true;});
+document.getElementById('quietBtn').addEventListener('click',()=>{document.getElementById('quiet').textContent='No pressure to reply. Take all the time you need.';});
+</script></body></html>
